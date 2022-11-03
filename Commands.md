@@ -173,7 +173,7 @@ ___
 - `/server banner background (server, background_image)` - Select the Background Image to be used as the Banner Image for the selected AMP Server.
 ___
 
-### **Setting AMP Server Nicknames**:
+# **Setting AMP Server Nicknames**:
 - First thing to remember is the Nickname must be **UNIQUE**. 
     - No two AMP Servers can have the same Nickname in their list of Nicknames.
 - These Nicknames will work during **auto-whitelist requests** allowing the bot to handle a variance of "Nicknames".
@@ -181,7 +181,7 @@ ___
     - **CAUTION**: Any SIMILARITIES between Server Nicknames will cause duplicate finds. See below.
         - *Example* - **Server 1**: `Vanilla MC` || **Server 2**: `Vanilla TDM` and you search for `Vanilla` would return multiple results.  
 
-### **Interacting with your AMP Server via Discord Channels**:
+# **Interacting with your AMP Server via Discord Channels**:
 - Set your Discord Console Channels and Discord Chat Channels per Server via
     - `/server console channel (server, channel)`
     - `/server chat channel (server, channel)`
