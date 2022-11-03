@@ -1,5 +1,6 @@
+
 <p align="center">
-![](https://github.com/k8thekat/GatekeeperV2/blob/main/resources/Gatekeeperv2%20Banner.jpg)
+    <img width="600" src="https://github.com/k8thekat/GatekeeperV2/blob/main/resources/Gatekeeperv2%20Banner.jpg" alt="Gatekeeperv2 Banner">
 </p>
 # **Gatekeeper V2**
 
