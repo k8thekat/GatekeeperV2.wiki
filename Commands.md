@@ -10,7 +10,7 @@ ___
     - See [Setting and Using Nicknames](#using-server-nicknames)
 
 
-## **Using your commands!**
+### **Using your commands!**
 - All commands using `(server)`, `(role)`, `(channel)` and `(flag)` have support for `autocomplete`.
 ___
 ### <u>Bot Commands</u>: 
