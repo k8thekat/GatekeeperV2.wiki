@@ -1,4 +1,6 @@
+<p align="center">
 ![](https://github.com/k8thekat/GatekeeperV2/blob/main/resources/Gatekeeperv2%20Banner.jpg)
+</p>
 # **Gatekeeper V2**
 
 Welcome to the efforts of countless hours of learning and failed attempts at writing code that culminated into this project known as Gatekeeper! Originally this started out as a bot to bring CubeCoders AMP to Discord with support for only Minecraft, but has evolved into this encompasing project of providing support for any type of server AMP can run along with providing as many of AMPs core features inside of Discord.
