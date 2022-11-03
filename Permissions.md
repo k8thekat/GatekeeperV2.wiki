@@ -69,21 +69,22 @@ ___
         ["bot.*", #This is my wildcard, allowing me to use any command that starts with '/bot'
         "-bot.status"]} #This is REMOVING the permission to use the command '/bot status' even though the wildcard exists.
     ```
-
+# **Permission Nodes**
+- This list may be missing permissions. You have been warned, check your logger for permission nodes.
 ___
-# Server Status Button Permissions
+## Server Status Button Permissions
 - For a User to interact with the buttons from the `/server status` command. They need the respective permission nodes.
     - **Start Button** requires `server.start`
     - **Stop Button** requires `server.stop`
     - **Restart Button** requires `server.restart`
     - **Kill Button** requires `server.kill`
 ___
-# Discord Console Channel Permissions
+## Discord Console Channel Permissions
 - For a user to interact/send console commands via the Discord Console Channel. They need `server.console.interact`
     - See [Commands-Interacting via Discord Channels](/COMMANDS.md#interacting-with-your-server-via-discord-channels)
 ___
-# **Full Permission Node List**
-- This list may be missing permissions. You have been warned, check your logger for permission nodes.
+
+## Node List
 ___
 ```py
 "bot.*",
