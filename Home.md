@@ -151,12 +151,12 @@ systemctl enable gatekeeper.service
 systemctl start gatekeeper.service
 ```
 
-## Useful Command
+### Useful Command
 - Use `systemctl status gatekeeper.service` to see the status of the Gatekeeper Service!
 
 *Thanks @LeviN*
 ___
-### **Credits**
+# **Credits**
 "**Thank You**" to everyone at CubeCoders Discord Server, especially *IceofWrath, Mike, Greelan* and everyone else in their discord.
 
 "**Thank You**" to everyone over at Discord.py Discord Server, especially *SolsticeShard and sgtlaggy* for all the silly questions I kept asking about embed's and Hybrid messages!
