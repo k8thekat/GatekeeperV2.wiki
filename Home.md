@@ -103,24 +103,24 @@ ___
 
 ### **Setting up your Server Status Displays**
 - First, set all your servers settings/information. See [Server Commands](https://github.com/k8thekat/GatekeeperV2/wiki/Commands)
-    - Adjust your settings via sub commands such as `IP`, `Description`, `DisplayName`, `Prefix` and `Whitelist` to name a few.
-    - **TIP**: You can do this after you set your Display Banner location, the bot will updated the information automatically.
+  - Adjust your settings via sub commands such as `IP`, `Description`, `DisplayName`, `Prefix` and `Whitelist` to name a few.
+  - **TIP**: You can do this after you set your Display Banner location, the bot will updated the information automatically.
 
 - Pick which style of Display you'd like. The Bot supports Discord Embeds or Custom Images.
-    - Use `/bot banner type (type)` and select the type of display you'd like.
+  - Use `/bot banner type (type)` and select the type of display you'd like.
 
 - Use `/server display` in the channel you wish to display your Server Status/Info..
-    - **TIP**: You can pin the messages and thus never moving them!
-    - **ATTENTION**: The Bot will update these banners every minute with current AMP and DB Information.
+  - **TIP**: You can pin the messages and thus never moving them!
+  - **ATTENTION**: The Bot will update these banners every minute with current AMP and DB Information.
 ______
 ## **Launch Args**
 - These are append to the command line when launching the bot. *(eg. `start.py -super`)*
-    - `-token` - Bypasse tokens validation check. *(Mandatory for AMP Template Installations/Operations)*
-    - `-command` - Enable slash command print statements for user traceback. 
-    - `-super` - This leaves AMP Super Admin role intact, use at your own risk.    
-    - `-dev` - Enable development print statments. *(used for development)*
-    - `-debug` - Enables *DEBUGGING* level for logging. *(used for development)*
-    - `-discord` - Disables Discord Intigration *(used for testing)*
+  - `-token` - Bypasse tokens validation check. *(Mandatory for AMP Template Installations/Operations)*
+  - `-command` - Enable slash command print statements for user traceback. 
+  - `-super` - This leaves AMP Super Admin role intact, use at your own risk.    
+  - `-dev` - Enable development print statments. *(used for development)*
+  - `-debug` - Enables *DEBUGGING* level for logging. *(used for development)*
+  - `-discord` - Disables Discord Intigration *(used for testing)*
 
 ___
 ## **Using Gatekeeperv2 as a Service**
