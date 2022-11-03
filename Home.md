@@ -15,7 +15,7 @@ Come Join my Discord - **[Kat's Paradise](https://discord.gg/BtNyU8DFtt)**
 ___
 - User friendly with very basic setup required by the User. 
     - **Gatekeeperv2** can manage its own permissions inside of AMP.
-    - Can Support more complex Permission setups. See the [Permissions Guide](/PERMISSIONS.md) for more information.
+    - Can Support more complex Permission setups. See the [Permissions Guide](https://github.com/k8thekat/GatekeeperV2/wiki/Permissions) for more information.
 - Ability to control AMP Servers with Discord slash commands and Text input.
     - Interaction with AMP Server Consoles and Server Chat via Discord Text Channels.
 - Uses a SQL Database to store Users and Server information.
@@ -50,7 +50,7 @@ ___
 ### **Manual Instructions**
 1. Create an AMP user for the Bot with `Super Admins` role, must be done on the Global AMP Home Screen GUI.
     - Usually this is the URL ending in **8080** when connecting to AMP. *(eg. `http://X.X.X.X:8080`)*
-2. Follow the instructions in `tokenstemplate.py` file -> [tokenstemplate.py](/tokenstemplate.py)
+2. Follow the instructions in `tokenstemplate.py` file -> [tokenstemplate.py](https://github.com/k8thekat/GatekeeperV2/blob/main/tokenstemplate.py)
 3. From Command Line run script `start.py` *(eg. `../Discord Bot/start.py`)*
     - Run the bot, it will finish installing the rest of the requirements.
 4. See **[Interacting with the Bot~](#interacting-with-the-bot)**
@@ -72,13 +72,13 @@ ___
 
 ### **Updating the Command Tree**
 - When commands are added or removed it is highly suggested that you `reset` your command tree and `re-sync`
-    - See **[Bot Commands](/COMMANDS.md#ubot-commandsu)** `/bot utils sync` for details on how to reset your local command tree.
+    - See **[Bot Commands](https://github.com/k8thekat/GatekeeperV2/wiki/Commands)** `/bot utils sync` for details on how to reset your local command tree.
     
 ### **Setting up a NON-Discord Adminstrator Role for the Bot**
 - Use `/bot moderator (role)` and the bot will add that role as the minimum required role to interact with the bot.
     - **TIP**: Use this if you want NON-Discord Admins to have the ability to interact with the bot
     - It does honor the role heirarchy set via `Discord -> Server Settings -> Roles`.
-    - Want more control? See **[Setting up Custom Permissions](/PERMISSIONS.md#permissions).**
+    - Want more control? See **[Setting up Custom Permissions](https://github.com/k8thekat/GatekeeperV2/wiki/Permissions).**
 
 ### **Setting your AMP Console Channels**
 - Use `/server console channel (channel)` and the bot will begin sending AMP Console messages to that channel. 
@@ -102,7 +102,7 @@ ___
     - **TIP**: You can set this value to `None` or `0` to allow the bot to instantly whitelist the user.
 
 ### **Setting up your Server Status Displays**
-- First, set all your servers settings/information. See [Server Commands](/COMMANDS.md#server-commands)
+- First, set all your servers settings/information. See [Server Commands](https://github.com/k8thekat/GatekeeperV2/wiki/Commands)
     - Adjust your settings on via sub commands such as `IP`, `Description`, `DisplayName`, `Prefix` and `Whitelist` to name a few.
     - **TIP**: You can do this after you set your Display Banner location, the bot will updated the information automatically.
 
