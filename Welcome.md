@@ -39,7 +39,7 @@ ___
 
 ### **Creating a Discord Bot Account**
 1. Please visit [Creating a Bot Account](https://discordpy.readthedocs.io/en/stable/discord.html)
-    - Use this Scope and Permissions -> **[Permissions](/resources/Bot%20Permissions.png)**
+    - Use this Scope and Permissions -> **[Permissions](https://github.com/k8thekat/GatekeeperV2/tree/main/resources/Bot%20Permissions.png)**
 
 ## **Installation Methods**
 ___
