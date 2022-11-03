@@ -19,7 +19,7 @@ ___
     - **TIP**: Please see `/bot permissions` for more control. 
 - `/bot permissions (type)` - Sets the Bot Permissions to either `Default` or `Custom`.
     - **ATTENTION**: Requires Discord Administrator to use!
-    - **TIP**: Please see **[Permissions](/PERMISSIONS.md)** if you want `Custom` control over command usage.
+    - **TIP**: Please see **[Permissions](https://github.com/k8thekat/GatekeeperV2/wiki/Permissions)** if you want `Custom` control over command usage.
 - `/bot settings` - Lists Bot settings such as channels and whitelist status.
 - `/bot donator (role)` - Sets the Donator Role for Donator Only AMP Server access.
     - **TIP**: This will prevent people without the role from requesting whitelist to Donator only Servers.
@@ -74,14 +74,14 @@ ___
 
 ### <u>User/Member Group Commands</u>: 
 - `/user info (user)` - Displays a Discord Users information and their Database information.
-- `/user add (user,mc_ign,mc_uuid,steamid)` - Adds a User to the Database with the provided arguments.
+- `/user add (user, mc_ign, mc_uuid, steamid)` - Adds a User to the Database with the provided arguments.
     - **ATTENTION**: `user` is the **only required paramater**. 
         - **TIP**: Supports Discord Name/ID or Discord Display Name/Nickname's.
     - `mc_ign` and `mc_uuid` are optional.
         - **TIP**: When providing `mc_ign`, the bot will fetch the `mc_uuid` and set it for you in the Database if not provided.
     - `steamid` is optional. 
         - **TIP**: You can get someones `steamid` via their name at [Steam Finder](https://www.steamidfinder.com) or use `/user steamid (name)`
-- `/user update (user,mc_ign,mc_uuid,steamid)` - Updates the Users Database information with the provided arguments.
+- `/user update (user, mc_ign, mc_uuid, steamid)` - Updates the Users Database information with the provided arguments.
 - `/user uuid (mc_ign)` - Gets a users UUID! via Minecraft In-Game Name *(eg. mc_ign = k8_thekat)*
 - `/user role (role)` - Sets a users permission role level. See [Permissions](/PERMISSIONS.md)
     - **TIP**: These have prefix's that you can set, allowing you to give people custom prefix's via a role for displaying inside of your Servers!
