@@ -103,7 +103,7 @@ ___
 
 ### **Setting up your Server Status Displays**
 - First, set all your servers settings/information. See [Server Commands](https://github.com/k8thekat/GatekeeperV2/wiki/Commands)
-    - Adjust your settings on via sub commands such as `IP`, `Description`, `DisplayName`, `Prefix` and `Whitelist` to name a few.
+    - Adjust your settings via sub commands such as `IP`, `Description`, `DisplayName`, `Prefix` and `Whitelist` to name a few.
     - **TIP**: You can do this after you set your Display Banner location, the bot will updated the information automatically.
 
 - Pick which style of Display you'd like. The Bot supports Discord Embeds or Custom Images.
