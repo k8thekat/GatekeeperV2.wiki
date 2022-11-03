@@ -144,7 +144,8 @@ RestartSec= 15
 WantedBy= multi-user.target
 ```
 
-### __Then run these in the command line.__
+### Starting the Service
+ __Then run these in the command line.__
 ```
 systemctl daemon-reload
 systemctl enable gatekeeper.service
