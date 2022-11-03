@@ -17,7 +17,7 @@ ___
     - **TIP** - The bot will still respect those with __Discord Administrator Permission__ privelage under `Role -> Advanced Permissions`.
         - **WARNING**: The bot will no longer respect the role set by `/bot moderator`, it is completely bypassed.
 
-### **Setting up your Permissions File**
+## **Setting up your Permissions File**
 - Each role must have a `name`, `discord_role_id`, `prefix` and `permissions`. 
     - **ATTENTION**: All these values must exist! `discord_role_id` and `prefix` are the only ones that can be set to `"None"`
     - **TIP**: You can get a Discord role's ID via the `/bot roleid (role)` command.
@@ -31,10 +31,10 @@ ___
         "bot.sync"]
     ```
 
-### **Using your Permission Nodes**
+# **Using your Permission Nodes**
 ___
 
-### Adding Permissions:
+## Adding Permissions:
 - Simply place the permission node inside the Roles permissions list.
     - **REMINDER**: You want to place the permission node inside the `opening "[" and closing "]"`, each entry needs `quotes("double")` and between each entry needs to be a `comma(,)`. *(eg `'-bot.status', '-bot.)*
     
@@ -47,7 +47,7 @@ ___
         "bot.ping",
         "bot.sync"]} 
     ```
-### Removing Permissions:
+## Removing Permissions:
 - Simply place the permission node inside the Roles permissions list with a `-` in front of it. *(eg. `-bot.status`)*
     - **REMINDER**: You want to place the permission node inside the `opening "[" and closing "]"`, each entry needs `quotes("double")` and between each entry needs to be a `comma(,)`. *(eg `"-bot.status", "-bot.ping"`)*
     ```python
@@ -59,7 +59,7 @@ ___
         "bot.restart"]} 
     ```
 
-### Adding Wildcard Permissions:
+## Adding Wildcard Permissions:
 - Adding the permission node `server.*` would give the Role full access to any `/server` command.
     - *Location of the wildcard does not matter.*
 - **TIP**: You can __REMOVE__ permission for a specific command simply by adding a `-` before the permission node *(eg. `-server.list`)* 
@@ -73,18 +73,18 @@ ___
     ```
 
 ___
-### Server Status Button Permissions:
+# Server Status Button Permissions:
 - For a User to interact with the buttons from the `/server status` command. They need the respective permission nodes.
     - **Start Button** requires `server.start`
     - **Stop Button** requires `server.stop`
     - **Restart Button** requires `server.restart`
     - **Kill Button** requires `server.kill`
 ___
-### Discord Console Channel Permissions:
+# Discord Console Channel Permissions:
 - For a user to interact/send console commands via the Discord Console Channel. They need `server.console.interact`
     - See [Commands-Interacting via Discord Channels](/COMMANDS.md#interacting-with-your-server-via-discord-channels)
 ___
-#### **Full Permission Node List**
+# **Full Permission Node List**
 - This list may be missing permissions. You have been warned, check your logger for permission nodes.
 ___
 ```py
