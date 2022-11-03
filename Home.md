@@ -30,7 +30,7 @@ ___
 - Supports custom Banner images for displaying AMP Server specific information.
    
 
-### **Requirements**
+## **Requirements**
 _________
 - Python 3.11 or greater
 - Pip 2.1 or greater
@@ -63,6 +63,16 @@ ___
 4. See **[Interacting with the Bot~](#interacting-with-the-bot)**
 ___
 
+### **Launch Args**
+- These are append to the command line when launching the bot. *(eg. `start.py -super`)*
+  - `-token` - Bypasse tokens validation check. *(Mandatory for AMP Template Installations/Operations)*
+  - `-command` - Enable slash command print statements for user traceback. 
+  - `-super` - This leaves AMP Super Admin role intact, use at your own risk.    
+  - `-dev` - Enable development print statments. *(used for development)*
+  - `-debug` - Enables *DEBUGGING* level for logging. *(used for development)*
+  - `-discord` - Disables Discord Intigration *(used for testing)*
+
+___
 ## **Interacting with the Bot**
 ### **First Time Startup**
 - After Gatekeeper has connected to your server, please run the command `$bot utils sync`. 
@@ -112,16 +122,6 @@ ___
 - Use `/server display` in the channel you wish to display your Server Status/Info..
   - **TIP**: You can pin the messages and thus never moving them!
   - **ATTENTION**: The Bot will update these banners every minute with current AMP and DB Information.
-______
-## **Launch Args**
-- These are append to the command line when launching the bot. *(eg. `start.py -super`)*
-  - `-token` - Bypasse tokens validation check. *(Mandatory for AMP Template Installations/Operations)*
-  - `-command` - Enable slash command print statements for user traceback. 
-  - `-super` - This leaves AMP Super Admin role intact, use at your own risk.    
-  - `-dev` - Enable development print statments. *(used for development)*
-  - `-debug` - Enables *DEBUGGING* level for logging. *(used for development)*
-  - `-discord` - Disables Discord Intigration *(used for testing)*
-
 ___
 ## **Using Gatekeeperv2 as a Service**
 - Log into your dedicated server/VPS via root. 
