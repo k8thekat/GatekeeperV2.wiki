@@ -1,15 +1,13 @@
-# **Permissions**
 
+# **Features**
 This section is for those wanting to really "Fine Tune" your permissions. 
-
-## **Features**
 ___
 - Gatekeeperv2 has the ability to set permissions *per command* or *globally* across a parent command.
     - *See below for [How to use!](#using-your-permission-nodes)*
 - You can make as many "Roles" as you want and can assign them to Discord users however you want! 
     - The only restriction is that **ANY ROLE** you give a Discord User via the `/user role` command **MUST EXIST** in the `bot_perms` file or it won't work.
 
-## **Enabling Custom Permissons**
+# **Enabling Custom Permissions**
 - After configuring your `bot_perms.json` file, simply restart Gatekeeper and use the command `/bot permissions` and select `Custom`
     - Gatekeeper will verify the file, reporting any issues it finds and exiting. You must restart the bot after fixing your permissions file.
         - **TIP**: I strongly recommend keeping a backup of the file when making changes. 
@@ -17,7 +15,7 @@ ___
     - **TIP** - The bot will still respect those with __Discord Administrator Permission__ privelage under `Role -> Advanced Permissions`.
         - **WARNING**: The bot will no longer respect the role set by `/bot moderator`, it is completely bypassed.
 
-## **Setting up your Permissions File**
+# **Setting up your Permissions File**
 - Each role must have a `name`, `discord_role_id`, `prefix` and `permissions`. 
     - **ATTENTION**: All these values must exist! `discord_role_id` and `prefix` are the only ones that can be set to `"None"`
     - **TIP**: You can get a Discord role's ID via the `/bot roleid (role)` command.
