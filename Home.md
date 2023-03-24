@@ -32,7 +32,7 @@ ___
 
 ## **Requirements**
 _________
-- Python 3.11 or greater
+- Python 3.8 or greater
 - Pip 2.1 or greater
 - Cube Coders AMP License
     - *https://cubecoders.com/AMP*
