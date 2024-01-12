@@ -61,7 +61,7 @@ Most of the settings will be handles via [Server Setting Commands](https://githu
 ___
 Cool you have probably figured out how to edit your banners and make them look how you want; but you still cant see them anywhere yet. Let's start!
 
-Full list of commands -> [Banner Group commands](/COMMANDS.md#bot-bannergroup-commands)
+Full list of commands -> [Banner Group commands](https://github.com/k8thekat/GatekeeperV2/blob/main/COMMANDS.md#bot-bannergroup-commands)
 
 1. First we need to create a `Banner Group` use `/bot bannergroup create_group` and enter a group name *(eg. Minecraft)*
     - The name you enter is for identifcation purposes only. Autocomplete will prompt all group names.
