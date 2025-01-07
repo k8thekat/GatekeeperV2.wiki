@@ -10,6 +10,7 @@ Need Support or have questions? Please visit my Discord and post in the respecti
 
 Come Join my Discord - **[Kat's Paradise](https://discord.gg/BtNyU8DFtt)**
 
+**WARNING** -- Some or all of this content is out of date and no longer current as the project is in minimal support/dev status.
 
 ## **Features**
 ___
